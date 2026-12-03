@@ -1,0 +1,31 @@
+{
+  "name": "@lineandstone/essentials-icons",
+  "version": "1.0.0",
+  "description": "50 open-source essential UI line icons from LINE & STONE: 24 px grid, 1 px stroke, currentColor SVG. CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "author": "Pin Huang (LINE & STONE) <lineandstoneco@gmail.com>",
+  "homepage": "https://github.com/lineandstone/essentials-icons#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lineandstone/essentials-icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lineandstone/essentials-icons/issues"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "svg-icons",
+    "line-icons",
+    "outline-icons",
+    "ui-icons",
+    "icon-set",
+    "cc-by-4.0",
+    "lineandstone"
+  ],
+  "files": [
+    "svg",
+    "LICENSE"
+  ],
+  "sideEffects": false
+}
